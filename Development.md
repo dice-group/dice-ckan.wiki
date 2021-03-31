@@ -1,0 +1,7 @@
+Bash
+
+`docker exec -it ckan bash`
+
+Remove containers and volumes
+
+`docker stop ckan db solr redis datapusher ; docker rm ckan db solr redis datapusher ; docker volume rm docker_ckan_config docker_ckan_home docker_ckan_storage docker_pg_data`
