@@ -1,6 +1,7 @@
 Bash
 
-`docker exec -it ckan bash`
+`docker exec -it ckan bash`  
+`docker exec -u 0 -it ckan bash # as root`
 
 Remove containers and volumes
 
