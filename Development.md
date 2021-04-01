@@ -1,3 +1,5 @@
+# Docker
+
 Bash
 
 `docker exec -it ckan bash`  
@@ -11,3 +13,9 @@ The created CKAN datasets were not removed. Try:
 
 * `docker volume prune`
 * `docker-compose down -v --rmi all --remove-orphans` ([src](https://vsupalov.com/cleaning-up-after-docker/))
+
+
+# Files
+
+* ckan container: `/usr/lib/ckan/venv/src/ckan`
+* ckan container: `/usr/lib/ckan/venv/src/ckan/ckan/public/base`
