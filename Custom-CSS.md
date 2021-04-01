@@ -9,6 +9,7 @@ body { background-color: #006BD9 }
 .account-masthead .account ul li { border-left-style: none }
 .masthead .navigation .nav-pills li.active a { background-color: #003162 }
 .masthead .navigation .nav-pills li a:hover { background-color: #003162 }
+.masthead .navigation .nav-pills li a:focus { background-color: #003162 }
 
 /* footer */
 .site-footer { background-color: #003162 }
