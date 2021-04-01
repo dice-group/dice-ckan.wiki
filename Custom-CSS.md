@@ -15,6 +15,6 @@ body { background-color: #006BD9 }
 .site-footer { background-color: #003162 }
 
 /* search startpage */
-.homepage .module-search .module-content { background-color: #006BD9 }
-.homepage .module-search .tags { background-color: #0453A4 }
+.homepage .module-search .module-content { background-color: #0453A4 }
+.homepage .module-search .tags { background-color: #014790 }
 ```
