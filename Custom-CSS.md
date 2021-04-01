@@ -10,7 +10,6 @@ body { background-color: #006BD9 }
 .masthead .navigation .nav-pills li.active a { background-color: #003162 }
 .masthead .navigation .nav-pills li a:hover { background-color: #003162 }
 
-
 /* footer */
 .site-footer { background-color: #003162 }
 
