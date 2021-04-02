@@ -6,6 +6,12 @@
 `docker exec -u 0 -it ckan bash # as root`
 
 
+## Edit config
+
+`docker volume inspect docker_ckan_config`  
+`sudo nano /var/lib/docker/volumes/docker_ckan_config/_data/production.ini`
+
+
 ## Remove containers and volumes
 
 `docker-compose down -v`
