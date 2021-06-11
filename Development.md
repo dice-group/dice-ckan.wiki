@@ -9,7 +9,10 @@
 ## Remove containers and volumes
 
 * `docker-compose down -v` (https://docs.docker.com/compose/reference/down/)
-
+* `docker ps -a`  
+  `docker volume ls`  
+  `docker rm ckan redis solr db datapusher`  
+  `docker volume rm docker_ckan_config docker_ckan_home docker_ckan_storage docker_pg_data`
 
 ## Edit config locally
 
